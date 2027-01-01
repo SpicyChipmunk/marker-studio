@@ -1,8 +1,8 @@
 # Marker Studio
 
-Marker Studio turns a colouring page into a **marker-by-number guide**, using the Ohuhu and Copic alcohol markers you
-own. It finds the page's sections, gives each one a marker from your collection, and walks you through colouring it,
-one marker at a time.
+Marker Studio turns a colouring page, or any photo, into a **marker-by-number guide**, using the Ohuhu and Copic
+alcohol markers you own. It finds the page's sections, gives each one a marker from your collection, and walks you
+through colouring it, one marker at a time.
 
 **Open the app:** <https://spicychipmunk.github.io/marker-studio/>
 
@@ -25,6 +25,7 @@ Marker Studio isn't affiliated with or endorsed by Ohuhu or Copic.
    which set you have? Scan 3 caps and the app works it out.
 3. **Make a guide.** Choose a photo of a line-art colouring page, a picture you've downloaded, or a PDF, or try the
    sample. The app finds the sections (the areas you'll colour) and picks a marker for each from the markers you own.
+   Or make a page from any photo, of a pet, a flower or people.
 4. **Make it yours.** Tap a section to change its colour or pin it. **Pattern** sets how the colours spread (a
    Gradient that flows across the page, Random, Blend, colours from a photo, or your own picks), **Colours** sets the
    mood and how many markers, and **Shading** adds light and shadow. **Shuffle** tries another arrangement, and
@@ -52,7 +53,7 @@ Marker Studio isn't affiliated with or endorsed by Ohuhu or Copic.
 - **Photograph your caps:** photograph each tray from above, caps up, in good light (about half a tray a photo:
   closer reads more). The codes are read on your device, so your photos never leave it; anything unclear is asked
   about, with a picture of the cap. It needs iPadOS or iOS 16.4 or later, or a current browser, and a one-time
-  download of about 22 MB.
+  download of up to 22 MB.
 - **Scan or type codes:** type codes one at a time, or paste a list from a receipt, an order email or a spreadsheet.
   On an iPad or iPhone you can also scan each cap with the keyboard's **Scan Text**.
 - **Ohuhu's older codes** (from before Ohuhu renumbered its markers) are recognised when you scan or photograph caps.
